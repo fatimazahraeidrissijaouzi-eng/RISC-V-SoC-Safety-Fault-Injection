@@ -1,0 +1,25 @@
+# ModelSim
+work/
+*_work/
+*.wlf
+wlf*
+transcript
+modelsim.ini
+*.vstf
+
+# Quartus
+db/
+incremental_db/
+output_files/
+*.qws
+*.sof
+*.pof
+*.jdi
+
+# Temporary files
+*.bak
+*.zip
+*.tmp
+.vscode/
+Thumbs.db
+Desktop.ini
